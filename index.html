@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sushi Market Dashboard</title>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+body{font-family:Arial,sans-serif;max-width:1200px;margin:auto;padding:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.card{border:1px solid #ddd;border-radius:8px;padding:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<h1>Рынок суши — аналитический дашборд</h1>
+<p>Готов для GitHub Pages. Замените данные при необходимости.</p>
+<div class="cards">
+<div class="card"><h3>KPI</h3><p>Исследование аудитории</p></div>
+<div class="card"><h3>Потребители</h3><p>Возраст, пол, доход</p></div>
+<div class="card"><h3>Поведение</h3><p>Частота посещений</p></div>
+<div class="card"><h3>Конкуренты</h3><p>Популярность брендов</p></div>
+</div>
+<div class="grid">
+<div id="chart1"></div>
+<div id="chart2"></div>
+</div>
+<script>
+Plotly.newPlot('chart1',[{type:'bar',x:['18-24','25-34','35+'],y:[40,35,25]}],{title:'Возрастные сегменты'});
+Plotly.newPlot('chart2',[{type:'pie',labels:['Женщины','Мужчины'],values:[60,40]}],{title:'Пол аудитории'});
+</script>
+</body>
+</html>
